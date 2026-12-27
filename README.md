@@ -4,6 +4,10 @@
 
 可通过 FFmpeg 的 flite 过滤器离线合成英文示范声，也可以注入其他语言的实现。返回 WAV、采样点数、采样率和秒数。
 
+**下一阶段设计 · 中文语音与原始采样接入**　[需求](docs/requirements.md#下一阶段需求) · [架构](docs/architecture.md#下一阶段架构) · [实施与验收](docs/implementation.md#下一阶段实施与验收)。提案中的新接口尚未发布。
+
+[试读换版后的时长证据](docs/architecture.md#试读换版后的时长证据)　换声后应对新音频重新听校。即使两版等长，词级时间也可能不同。
+
 ## 在本地试用
 
 Node.js 22 以上。安装 FFmpeg 和 ffprobe，确保在 PATH 上。源码无第三方 npm 依赖，进入仓库根目录运行。
